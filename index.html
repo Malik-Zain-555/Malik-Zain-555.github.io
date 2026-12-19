@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kinoro: a fast video and music player for Windows</title>
+<meta name="description" content="Kinoro is a fast video and music player for Windows. Free, without ads. Kinoro Pro adds more tools for a one-time 6.99 USD.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --ground: #12131c; --card: #1f2231; --raised: #2b2f43; --text: #f1f2f8; --muted: #a2a8be; --ink: #22130a; --sun: #ffc04a; --ember: #ff7d5a; color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--ground); color: var(--text); font: 17px/1.55 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 28px 20px 72px; }
+  header { display: flex; align-items: center; gap: 12px; font-weight: 600; font-size: 22px; }
+  header img { width: 40px; height: 40px; }
+  header nav { margin-left: auto; font-size: 16px; font-weight: 400; display: flex; gap: 20px; flex-wrap: wrap; }
+  h1 { font-size: clamp(38px, 7vw, 68px); line-height: 1.05; letter-spacing: -.025em; margin: 72px 0 16px; max-width: 16ch; text-wrap: balance; }
+  h2 { font-size: 26px; letter-spacing: -.01em; margin: 56px 0 16px; }
+  p, ul { max-width: 62ch; margin: 0 0 16px; }
+  a { color: var(--sun); text-underline-offset: 3px; }
+  .muted, .muted a { color: var(--muted); }
+  .get { display: inline-block; margin: 8px 12px 10px 0; padding: 16px 30px; border-radius: 14px; background: linear-gradient(105deg, var(--sun), var(--ember)); color: var(--ink); font-size: 20px; font-weight: 600; text-decoration: none; }
+  .plain { display: inline-block; margin: 8px 0 10px; padding: 16px 30px; border-radius: 14px; background: var(--raised); color: var(--text); font-size: 20px; font-weight: 600; text-decoration: none; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .card { background: var(--card); border-radius: 14px; padding: 20px 24px; }
+  .card h3 { margin: 0 0 8px; font-size: 20px; }
+  .card p { margin: 0 0 10px; }
+  footer { margin-top: 72px; border-top: 1px solid var(--raised); padding-top: 20px; }
+  :focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+  @media (max-width: 640px) { .cards { grid-template-columns: 1fr; } h1 { margin-top: 48px; } }
+</style>
+<main>
+  <header><img src="icon.png" alt="">Kinoro<nav><a href="kinoro/">Download</a><a href="kinoro/pro.html">Pro</a><a href="kinoro/terms.html">Terms</a><a href="kinoro/refunds.html">Refunds</a><a href="kinoro/privacy.html">Privacy</a></nav></header>
+
+  <h1>A fast video and music player for Windows.</h1>
+  <p>Kinoro opens a video in half a second, plays your music library, and can write English subtitles on your own computer for videos that have none. It is free, with no ads and no account.</p>
+  <a class="get" href="kinoro/">Get Kinoro, free</a>
+  <a class="plain" href="kinoro/pro.html">Kinoro Pro</a>
+
+  <h2>Free and Pro</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Kinoro, free</h3>
+      <p>Videos up to 4K, music by artist, album and playlist, lyrics, a mini player, and English subtitles made offline. Everything it does today stays free.</p>
+      <p><a href="kinoro/">Download page</a> · also in the Microsoft Store</p>
+    </div>
+    <div class="card">
+      <h3>Kinoro Pro, 6.99 USD once</h3>
+      <p>Clips and GIFs, a sharper picture, skipping intros and sponsors, a transcript with search, and English subtitles and an English voice for videos in other languages.</p>
+      <p><a href="kinoro/pro.html">What Pro adds, and buying</a></p>
+    </div>
+  </div>
+
+  <h2>Buying and support</h2>
+  <p>Kinoro Pro is sold through Paddle.com, our reseller and Merchant of Record, which handles payment, taxes and refunds. See the <a href="kinoro/terms.html">terms</a>, the <a href="kinoro/refunds.html">refund policy</a> (14 days, no questions) and the <a href="kinoro/privacy.html">privacy policy</a>.</p>
+  <p>Questions about an order: reply to Paddle's email or go to <a href="https://paddle.net">paddle.net</a>. Questions about Kinoro: <a href="https://github.com/Malik-Zain-555/kinoro/issues">github.com/Malik-Zain-555/kinoro/issues</a>.</p>
+
+  <footer class="muted"><p>Kinoro, a video and music player for Windows 10 and 11.</p></footer>
+</main>
+</html>
